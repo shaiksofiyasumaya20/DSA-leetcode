@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/shaiksofiyasumaya20/DSA-leetcode/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/shaiksofiyasumaya20/DSA-leetcode/tree/master/0042-trapping-rain-water) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/shaiksofiyasumaya20/DSA-leetcode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## Monotonic Stack
@@ -72,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/shaiksofiyasumaya20/DSA-leetcode/tree/master/0020-valid-parentheses) |
 | [0520-detect-capital](https://github.com/shaiksofiyasumaya20/DSA-leetcode/tree/master/0520-detect-capital) |
 | [0796-rotate-string](https://github.com/shaiksofiyasumaya20/DSA-leetcode/tree/master/0796-rotate-string) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/shaiksofiyasumaya20/DSA-leetcode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
@@ -79,4 +81,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0796-rotate-string](https://github.com/shaiksofiyasumaya20/DSA-leetcode/tree/master/0796-rotate-string) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/shaiksofiyasumaya20/DSA-leetcode/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
